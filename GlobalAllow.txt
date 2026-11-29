@@ -1,1 +1,3 @@
-(\.|^)service\.signalr\.net$
+||service.signalr.net^
+||common.iot.aic.lgthinq.com^
+||aic-common.lgthinq.com^
