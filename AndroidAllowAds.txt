@@ -17,6 +17,9 @@
 # https://help.adblockplus.org/hc/en-us/articles/360062733293
 # https://datatracker.ietf.org/doc/html/rfc5234
 
+##PC Shopping
+www.ojrq.net
+
 ## Mobile Game Ads – Unity Ads
 unityads.unity3d.com
 ads-config.unityads.unity3d.com
