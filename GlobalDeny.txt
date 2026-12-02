@@ -12,7 +12,6 @@
 ||gravatar.com^
 ||us.hilo.com^
 ||johnbealroofingkc.com^
-||xsolla.com^
 ||launchdarkly.com^
 ||trustedconsumervoice.com^
 ||leapgames.mobi^
