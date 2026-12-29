@@ -1,5 +1,8 @@
 # Customized
-||aliexpress.com^
+aliexpress.com
+kampfireganes.cn
+
+
 
 
 # Mobile Game Ads DNS Allowlist
@@ -37,6 +40,7 @@ prod.applovin.com
 prod-mediate-events.applovin.com
 ms.applovin.com
 ms.applvn.com
+applvn.com
 
 ## Mobile Game Ads – ironSource / Supersonic
 supersonicads.com
